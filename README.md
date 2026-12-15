@@ -1,54 +1,63 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Sven%20van%20de%20Lagemaat&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=CyberSecurity%20Student&descSize=18&descAlignY=55&textBg=false"/>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=svenrobbie">
-    <img src="https://komarev.com/ghpvc/?username=svenrobbie&label=Profile%20views&color=00FFFF&style=flat-square" alt="svenrobbie's profile views" />
-  </a>
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- Hi! 👋 I'm Sven van de Lagemaat
-- Cybersecurity student & passionate programmer exploring code, security, and digital problem-solving.
-- 💻 I love building tools, experimenting with new technologies, and improving systems—always with security and efficiency in mind.
-- 🔒 Currently diving deep into cybersecurity projects and honing my programming skills.
-- Let’s make the digital world a bit safer, one line of code at a time.
-
-
-## 🧠 My Focus Areas
-- Cybersecurity & ethical hacking
-- Secure coding & software development
-- Vulnerability research & penetration testing
-- Automation & scripting
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/svenvdlagemaat/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:contact@c14h19no2.nl" target="_blank"><img src="https://www.svgrepo.com/download/521128/email-1.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://c14h19no2.nl" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/WWW.svg" alt="Website" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img alt="C14H19NO2: secure systems that hold up" src="assets/banner-dark.png" width="100%">
 </picture>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
-</div>
+<p align="center">
+  <a href="https://c14h19no2.nl"><img alt="Website" src="https://img.shields.io/badge/c14h19no2.nl-0a0610?style=for-the-badge&logo=googlechrome&logoColor=c084fc"></a>
+  <a href="https://www.linkedin.com/in/svenvdla/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a0610?style=for-the-badge&logo=linkedin&logoColor=c084fc"></a>
+  <a href="https://c14h19no2.nl/.well-known/security.txt"><img alt="security.txt" src="https://img.shields.io/badge/security.txt-0a0610?style=for-the-badge&logo=letsencrypt&logoColor=fb923c"></a>
+</p>
 
+### Hi, I'm Sven
+
+Cybersecurity student and programmer focused on secure systems and DevOps. I learn by building: ethical hacking and vulnerability research, automating repeatable work, and running my own infrastructure like production.
+
+- **Security:** penetration testing, vulnerability research, secure coding and applied cryptography
+- **Automation:** pipelines, repeatable configuration and tooling that makes change safer to inspect
+- **Infrastructure:** virtualisation, DNS, identity, ingress and private access, all self-hosted
+
+### Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**RogueByte C2 framework**](https://github.com/svenrobbie/c2-framework) | Cross-platform command-and-control framework with an encrypted, passphrase-locked database, per-build RSA keys, runtime plugins, an alert-rules engine and a live React dashboard. *Educational use only.* | Python · Flask · React |
+| [**MeshCore for M5Stack C6L**](https://github.com/svenrobbie/MeshCore) | LoRa mesh firmware fork with custom repeater and companion UIs, airtime stats and an SSD1306 driver that safely shares the SPI bus with the radio. | C++ · LoRa · SPI |
+| [**Flip 2 DND**](https://github.com/svenrobbie/flip_2_dnd) | Flip your phone face down for Do Not Disturb. Paywall removed, polling replaced by broadcast receivers (service restarts down from 52 to 1), full Hilt migration. | Kotlin · Compose · Hilt |
+| [**Snowflake for Home Assistant**](https://github.com/svenrobbie/snowflake_for_HA) | Home Assistant add-on that runs a Tor Snowflake proxy, helping people in censored countries reach the open internet. | Docker · Tor · WebRTC |
+
+### Self-hosted stack
+
+Running the parts most people rent, on a virtualised base that keeps workloads isolated:
+
+<p>
+  <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox_VE-virtualisation-0a0610?style=flat-square&logo=proxmox&logoColor=c084fc&labelColor=1a1625">
+  <img alt="NPMplus" src="https://img.shields.io/badge/NPMplus-ingress_+_TLS-0a0610?style=flat-square&labelColor=1a1625">
+  <img alt="Authentik" src="https://img.shields.io/badge/Authentik-SSO_+_MFA-0a0610?style=flat-square&labelColor=1a1625">
+  <img alt="Technitium DNS" src="https://img.shields.io/badge/Technitium-DNS-0a0610?style=flat-square&labelColor=1a1625">
+  <img alt="WireGuard" src="https://img.shields.io/badge/WireGuard-private_access-0a0610?style=flat-square&logo=wireguard&logoColor=fb923c&labelColor=1a1625">
+</p>
+
+### Tools
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-1a1625?style=flat-square&logo=python&logoColor=c084fc">
+  <img alt="C++" src="https://img.shields.io/badge/C++-1a1625?style=flat-square&logo=cplusplus&logoColor=c084fc">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1a1625?style=flat-square&logo=kotlin&logoColor=c084fc">
+  <img alt="React" src="https://img.shields.io/badge/React-1a1625?style=flat-square&logo=react&logoColor=c084fc">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-1a1625?style=flat-square&logo=flask&logoColor=c084fc">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-1a1625?style=flat-square&logo=sqlite&logoColor=c084fc">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-1a1625?style=flat-square&logo=linux&logoColor=c084fc">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-1a1625?style=flat-square&logo=docker&logoColor=c084fc">
+  <img alt="Home Assistant" src="https://img.shields.io/badge/Home_Assistant-1a1625?style=flat-square&logo=homeassistant&logoColor=c084fc">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1a1625?style=flat-square&logo=githubactions&logoColor=c084fc">
+</p>
+
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/svenrobbie/svenrobbie/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/svenrobbie/svenrobbie/output/snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/svenrobbie/svenrobbie/output/snake.svg">
+</picture>
